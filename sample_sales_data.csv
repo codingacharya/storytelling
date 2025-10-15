@@ -1,0 +1,21 @@
+Order_ID,Order_Date,Ship_Date,Customer_Name,Region,Category,Sub_Category,Product_Name,Sales,Quantity,Discount,Profit
+CA-2023-1001,2023-01-06,2023-01-10,John Smith,West,Technology,Phones,Apple iPhone 13,999,1,0.05,250
+CA-2023-1002,2023-01-07,2023-01-12,Sarah Lee,East,Furniture,Chairs,Ergonomic Office Chair,199,2,0.1,40
+CA-2023-1003,2023-01-10,2023-01-14,Michael Brown,Central,Office Supplies,Paper,Recycled Printer Paper,15,5,0.0,5
+CA-2023-1004,2023-02-02,2023-02-06,Emily Davis,South,Technology,Accessories,Logitech Mouse,29,3,0.05,15
+CA-2023-1005,2023-02-05,2023-02-10,James Wilson,West,Furniture,Tables,Adjustable Standing Desk,399,1,0.2,50
+CA-2023-1006,2023-03-01,2023-03-04,Linda Martinez,East,Office Supplies,Binders,Heavy-Duty Binder,12,10,0.0,10
+CA-2023-1007,2023-03-05,2023-03-09,Robert Taylor,Central,Technology,Phones,Samsung Galaxy S22,899,1,0.1,200
+CA-2023-1008,2023-03-15,2023-03-18,Patricia Miller,South,Furniture,Bookcases,3-Shelf Wooden Bookcase,149,1,0.15,25
+CA-2023-1009,2023-04-01,2023-04-05,David Anderson,West,Office Supplies,Storage,Plastic File Organizer,39,4,0.0,20
+CA-2023-1010,2023-04-09,2023-04-13,Karen Thomas,East,Technology,Accessories,Wireless Keyboard,79,2,0.05,30
+CA-2023-1011,2023-05-02,2023-05-06,Jessica White,Central,Furniture,Chairs,Executive Leather Chair,299,1,0.1,60
+CA-2023-1012,2023-05-10,2023-05-14,Thomas Moore,South,Technology,Phones,Google Pixel 7,799,1,0.05,180
+CA-2023-1013,2023-06-01,2023-06-05,Betty Harris,West,Office Supplies,Art,Marker Set,25,3,0.0,8
+CA-2023-1014,2023-06-10,2023-06-13,Christopher Young,East,Furniture,Tables,Glass Coffee Table,179,1,0.2,20
+CA-2023-1015,2023-06-15,2023-06-18,Amanda Allen,Central,Technology,Accessories,External Hard Drive,89,2,0.1,35
+CA-2023-1016,2023-07-02,2023-07-05,Matthew Scott,South,Office Supplies,Envelopes,Manila Envelopes,9,8,0.0,4
+CA-2023-1017,2023-07-08,2023-07-12,Jennifer King,West,Furniture,Bookcases,4-Shelf Metal Bookcase,199,1,0.05,50
+CA-2023-1018,2023-08-01,2023-08-04,Anthony Wright,East,Technology,Phones,OnePlus 11,749,1,0.05,160
+CA-2023-1019,2023-08-10,2023-08-13,Barbara Hall,Central,Office Supplies,Labels,Label Roll,19,6,0.0,7
+CA-2023-1020,2023-09-01,2023-09-04,Steven Lopez,South,Furniture,Chairs,Mesh Back Chair,159,1,0.1,25
